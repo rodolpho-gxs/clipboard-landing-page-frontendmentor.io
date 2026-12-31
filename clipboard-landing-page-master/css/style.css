@@ -6,6 +6,8 @@
   padding: 0;
 }
 
+/*CONFIG*/
+
 :root {
     --color-primary-green: hsl(171, 66%, 44%);
     --color-primary-dark-green: hsl(171, 68%, 27%);
@@ -27,6 +29,8 @@
     --font-weight-2: 600;
 }
 
+
+/*CSS PADRÃO*/
 body {
     background-image: url("../images/bg-header-desktop.png");
     background-repeat: no-repeat;
@@ -61,8 +65,18 @@ p {
     color: var(--color-gray-500);
 }
 
+.estilo-paragrafo  {
+    width: 600px;
+}
 
-/*ESTILO HEADER*/
+
+.estilo-2-paragrafo  {
+    width: 900px;
+}
+
+
+/*SECTION HEADER *//*SECTION HEADER */
+
 header {
     width: 100%;
     display: flex;
@@ -131,10 +145,9 @@ header img {
     transform: translateY(3px);
 }
 
+/*ESTILO MAIN */
 
-/*ESTILO MAIN*/
-
-/*ESTILO Keep track of your snippets*/
+/*SECTION 1 Keep track of your snippets*//*SECTION 1 Keep track of your snippets*/
 main {
     width: 100%;
     display: flex;
@@ -161,6 +174,7 @@ main {
     gap: 20px;
 }
 
+
 .section-1-keep-features {
     display: flex;
     gap: 60px;
@@ -178,13 +192,17 @@ main {
     padding: 10px 0;
 }
 
-/*ESTILO Access Clipboard anywhere*/
+/*SECTION 2 Access Clipboard anywhere*//*SECTION 2 Access Clipboard anywhere*/
 .section-2-access {
     display: flex;
     flex-direction: column;
     gap: 20px;
     padding: 50px;
     text-align: center;
+    flex-wrap: nowrap;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
 }
 
 .section-2-access img{
@@ -192,8 +210,7 @@ main {
     margin-top: 50px;
 }
 
-/*ESTILO Supercharge your workflow*/
-
+/*SECTION 3 Supercharge your workflow*//*SECTION 3 Supercharge your workflow*/
 .section-3-supercharge-text {
     display: flex;
     flex-direction: column;
@@ -215,8 +232,7 @@ main {
     font-size: var(--font-size-p-2);
 }
 
-/*ESTILO logos*/
-
+/*SECTION 4 Supercharge your workflow*//*SECTION 4 Supercharge your workflow*/
 .section-4-logos {
     width: 100%;
     display: flex;
@@ -230,8 +246,7 @@ main {
 
 }
 
-/*ESTILO Clipboard for iOS and Mac OS*/
-
+/*SECTION 5 Clipboard for iOS and Mac OS*//*SECTION 5 Clipboard for iOS and Mac OS*/
 .section-5-clipboard {
     width: 100%;
     display: flex;
@@ -270,6 +285,10 @@ footer {
 
 footer img {
     width: 50px;
+}
+
+footer img:hover {
+    opacity: 0.5;
 }
 
 .footer-links {
