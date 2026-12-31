@@ -1,0 +1,308 @@
+@import url('https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+    --color-primary-green: hsl(171, 66%, 44%);
+    --color-primary-dark-green: hsl(171, 68%, 27%);
+    --color-primary-blue: hsl(233, 100%, 69%);
+    --color-primary-dark-blue: hsl(233, 50%, 39%);
+
+    --color-gray-700: hsl(210, 10%, 33%);
+    --color-gray-500: hsl(201, 11%, 66%);
+    --color-gray-300: hsl(201, 11%, 90%);
+
+    --font-size-1: 48px;
+    --font-size-2: 36px;
+    --font-size-3: 24px;
+    --font-size-p: 18px;
+    --font-size-p-2: 14px;
+    --font-size-p-3: 16px;
+    --font-family-1: "Bai Jamjuree", sans-serif;
+    --font-weight-1: 400;
+    --font-weight-2: 600;
+}
+
+body {
+    background-image: url("../images/bg-header-desktop.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-color: hsl(210, 46%, 95%);
+    font-family: var(--font-family-1);
+    font-size: var(--font-size-3);
+    font-weight: var(--font-weight-1);
+}
+
+h1 {
+    font-size: var(--font-size-1);
+    font-weight: var(--font-weight-2);
+    color: var(--color-gray-700);
+}
+
+h2 {
+    font-size: var(--font-size-2);
+    font-weight: var(--font-weight-2);
+    color: var(--color-gray-700);
+}
+
+h3 {
+    font-size: var(--font-size-3);
+    font-weight: var(--font-weight-2);
+    color: var(--color-gray-700);
+}
+
+p {
+    font-size: var(--font-size-p);
+    font-weight: var(--font-weight-1);
+    color: var(--color-gray-500);
+}
+
+
+/*ESTILO HEADER*/
+header {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 100px;
+    color: var(--color-gray-500);
+    text-align: center;
+}
+
+header img {
+    width: 100px;
+    margin-bottom: 20px;
+}
+
+.header-buttons {
+    display: flex;
+    gap: 20px;
+}
+
+.btn.btn-primary {
+    background-color: var(--color-primary-green);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 100px;
+    box-shadow: 0px 3px 0px var(--color-primary-dark-green);
+    font-family: var(--font-family-1);
+    font-weight: var(--font-weight-2);
+    font-size: var(--font-size-p);
+    text-decoration: none;
+}
+
+.btn.btn-primary:hover {
+    background-color: var(--color-primary-dark-green);
+    box-shadow: 0px 3px 0px var(--color-primary-green);
+
+}
+
+.btn.btn-primary:active {
+    box-shadow: none;
+    transform: translateY(3px);
+}
+
+.btn.btn-secondary {
+    background-color: var(--color-primary-blue);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 100px;
+    box-shadow: 0px 3px 0px var(--color-primary-dark-blue);
+    font-family: var(--font-family-1);
+    font-weight: var(--font-weight-2);
+    font-size: var(--font-size-p);
+    text-decoration: none;
+}
+
+.btn.btn-secondary:hover {
+    background-color: var(--color-primary-dark-blue);
+    box-shadow: 0px 3px 0px var(--color-primary-blue);
+
+}
+
+.btn.btn-secondary:active {
+    box-shadow: none;
+    transform: translateY(3px);
+}
+
+
+/*ESTILO MAIN*/
+
+/*ESTILO Keep track of your snippets*/
+main {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 100px;
+}
+
+.section-1-keep {
+    width: 100%;
+    text-align: center;
+}
+
+.section-1-keep h3:hover {
+    opacity: 0.5;
+    cursor: pointer;
+}
+ 
+.section-1-keep-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.section-1-keep-features {
+    display: flex;
+    gap: 60px;
+    justify-content: center;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.section-1-keep-features-text {
+    text-align: left;
+    margin: 90px 0;
+}
+
+.section-1-keep-features-items {
+    padding: 10px 0;
+}
+
+/*ESTILO Access Clipboard anywhere*/
+.section-2-access {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 50px;
+    text-align: center;
+}
+
+.section-2-access img{
+    width: 100%;
+    margin-top: 50px;
+}
+
+/*ESTILO Supercharge your workflow*/
+
+.section-3-supercharge-text {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+}
+
+.section-3-supercharge-features {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    text-align: center;
+    gap: 100px;
+    padding: 50px 0; 
+}
+
+.section-3-supercharge-features-items p {
+    width: 300px;
+    font-size: var(--font-size-p-2);
+}
+
+/*ESTILO logos*/
+
+.section-4-logos {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 100px;
+}
+
+.section-4-logos img:hover {
+    opacity: 0.5;
+
+}
+
+/*ESTILO Clipboard for iOS and Mac OS*/
+
+.section-5-clipboard {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 50px;
+}
+
+.section-5-clipboard-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+
+/*ESTILO footer*/
+
+footer {
+    background-color: var(--color-gray-300);
+    padding: 50px;
+    width: 100%;
+}
+
+.footer-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-content: center;
+    justify-content: space-around;
+    align-items: center;  
+}
+
+footer img {
+    width: 50px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 150px;
+}
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-column a {
+  color: var(--color-gray-500);
+  font-size: var(--font-size-p-3);
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-column a:hover {
+  color: var(--color-gray-700);
+}
+
+.footer-social {
+    display: flex;
+    gap: 20px;
+}
+
+.footer-social img {
+    width: 30px;
+}
+.footer-social img:hover {
+    opacity: 0.5;
+    cursor: pointer;
+}
